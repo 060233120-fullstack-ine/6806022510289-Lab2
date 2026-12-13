@@ -28,16 +28,6 @@
       <!-- CP5: render() วาดรายการอุปกรณ์ลงกล่องนี้ (กล่องเดียวกับ Lab 1) -->
       <ul id="equipment-list"></ul> 
     </main>
-    <script type="module" src="/src/main.ts"></script>
-    <script>
-    const ul = document.querySelector("#equipment-list");
-
-    lab1Data.forEach((item) => {
-      const li = document.createElement("li");
-      const statusText = item.available ? "ว่าง" : "ไม่ว่าง";
-      li.textContent = `${item.id}. ${item.name} (${statusText})`;
-      ul.appendChild(li);
-    });
-  </script>
+    <script type="module" src="/src/ui/main.ts"></script>
   </body>
 </html>
