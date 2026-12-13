@@ -39,10 +39,8 @@ export function canBorrow(items: readonly Equipment[], id: number, userId: strin
     return false;
   }
 
-  const held = items.filter((i) => i.borrowedBy === userId).length;
-  return held < 3;
+  return countHeld(items, userId) < MAX_BORROW;
 }
-
 // ---------- CP3 ----------
 
 /**
